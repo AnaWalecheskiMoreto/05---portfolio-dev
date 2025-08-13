@@ -1,0 +1,23 @@
+.title-lg {
+    font: var(--h1);
+}
+
+.title-md {
+    font: var(--h2);
+}
+
+.subtitle {
+    font: var(--h3);
+}
+
+.title-sm {
+    font: var(--h4);
+}
+
+.text-sm {
+    font: var(--h5);
+}
+
+.p {
+    font: var(--p);
+}
